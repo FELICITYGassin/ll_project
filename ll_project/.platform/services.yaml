@@ -2,5 +2,5 @@
 #   Platform.sh project.
 
 db:
-    type: postgresql:12
+    type: postgresql:12p
     disk: 1024
